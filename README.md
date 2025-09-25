@@ -2,7 +2,7 @@
 
 This project allows you to cycle through 4 LEDs by pressing a single button.  
 Each press turns off the current LED and lights up the next one in sequence.
-Simulated in Tinkercad, designed in Fritzing, and tested in a physical environment.
+Simulated in Fritzing and Tinkercad and tested in a physical environment.
 
 ----------------------------------------------------------------------------------------------------------------------------------
 
